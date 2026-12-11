@@ -1,0 +1,18 @@
+{
+  "schema": "aet.task/v1",
+  "id": "catalog-labels",
+  "objective": "Normalize the supplied catalog labels. Trim ASCII whitespace, lowercase, discard empty lines and duplicates, then sort lexicographically. Write one label per line, including a final LF.",
+  "context": "Synthetic UTF-8 input in examples/labels/input.txt. Its exact-byte SHA-256 is 7318529c1f5359375ce7c78b10cd88d8ac6db4826d976f2881c021a370fd1987. The reviewer owns the expected output digest.",
+  "authority": "Read the specified input. Produce only labels.txt in the assigned output directory and return a separate receipt. Work locally.",
+  "stop": "Stop and record a blocked receipt if the input digest differs or the originals cannot be returned.",
+  "checks": {
+    "input-pin": "Compare the original input SHA-256 with the digest in context.",
+    "normalized": "Inspect the output for sorted, distinct lowercase labels and a final LF."
+  },
+  "artifacts": {
+    "labels.txt": {
+      "description": "Normalized catalog labels in UTF-8 with LF endings.",
+      "sha256": "b3e3da58cd2e9e001c6f9e828f4258f877d9548a7345a890f08c2acf8c894717"
+    }
+  }
+}

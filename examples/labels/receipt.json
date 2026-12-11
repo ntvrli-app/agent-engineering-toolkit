@@ -1,0 +1,18 @@
+{
+  "schema": "aet.receipt/v1",
+  "task_id": "catalog-labels",
+  "task_sha256": "4fe45e4fecd7778f304e40cc472a1423a069a73697a9139a2e8485f9c73aae82",
+  "run_id": "attempt-1",
+  "outcome": "completed",
+  "blocker": null,
+  "checks": {
+    "input-pin": "pass",
+    "normalized": "pass"
+  },
+  "artifacts": {
+    "labels.txt": {
+      "bytes": 19,
+      "sha256": "b3e3da58cd2e9e001c6f9e828f4258f877d9548a7345a890f08c2acf8c894717"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "aet.receipt/v1",
+  "task_id": "catalog-labels",
+  "task_sha256": "4fe45e4fecd7778f304e40cc472a1423a069a73697a9139a2e8485f9c73aae82",
+  "run_id": "attempt-2",
+  "outcome": "blocked",
+  "blocker": "The pinned input was unavailable.",
+  "checks": {
+    "input-pin": "not-run",
+    "normalized": "not-run"
+  },
+  "artifacts": {}
+}
