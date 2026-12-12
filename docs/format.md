@@ -25,4 +25,4 @@ Slugs start with a lowercase ASCII letter or digit and may also contain hyphens.
 
 Each task has 1–32 checks and 1–32 artifacts. Manifest size is limited to 128 KiB each. Original files are limited to 16 MiB each and 64 MiB per delivery. The directory inventory is exact, including hidden entries. Use a physical local directory with single-link regular files, no symbolic directory components and no concurrent writers. Put manifests outside the originals directory. On macOS, paths beginning with the system aliases `/tmp` or `/var` may be rejected. Use the physical path of a trusted review directory. Native Windows filesystem verification is unsupported.
 
-The versioned JSON and documented CLI form the stable interfaces for this candidate. The Python package's implementation modules may change. A future schema version must have an explicit migration and retain fixtures for existing versions.
+The versioned JSON and documented CLI form the stable interfaces for v0.1.0. The Python package's implementation modules may change. A future schema version must have an explicit migration and retain fixtures for existing versions.

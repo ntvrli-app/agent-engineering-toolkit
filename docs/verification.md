@@ -1,4 +1,10 @@
-# Candidate verification record
+# v0.1.0 verification record
+
+## Licensed build · 12 December 2026
+
+The standalone archive now includes the root [MIT License](../LICENSE). Two local Python 3.12.16 builds produced identical 20,987-byte archives with SHA-256 `42aaddce79ca583b25add16f51cedba446399aa731c058bc6aa5306c2d5004b8`. All six Python entries were byte-identical to the earlier build. The 35 tests passed, including an exact comparison of the packaged notice with the source license. The completed and blocked examples returned exits 0 and 2 respectively.
+
+## Earlier implementation review · 11 December 2026
 
 The code under review is [8e730a9](https://github.com/ntvrli-app/agent-engineering-toolkit/commit/8e730a9a597f409ec35e6f09e7b14edfd82d25d3). A separate reviewer used a fresh local clone without Git object sharing, a detached checkout and a Python 3.9.6 environment without pip or installed third-party distributions on macOS. This record describes observed results from 11 December 2026.
 

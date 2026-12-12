@@ -51,6 +51,6 @@ All commands emit their results to stdout. To save a new receipt, redirect stdou
 
 The output is JSON on a valid result, including exits 2 and 3. A successful `receipt` command records the producer's declaration and returns 0, including when it writes a blocked record.
 
-[Codex walkthrough and blocked example](docs/workflow.md) · [Format and limits](docs/format.md) · [Design and research](docs/design.md) · [Verification record](docs/verification.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [v0.1.0 candidate notes](CHANGELOG.md)
+[Codex walkthrough and blocked example](docs/workflow.md) · [Format and limits](docs/format.md) · [Design and research](docs/design.md) · [Verification record](docs/verification.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [v0.1.0 release notes](CHANGELOG.md)
 
-Independent project. The owner is reviewing the license for v0.1.0. No open-source license has been granted yet.
+Agent Engineering Toolkit is an independent project distributed under the [MIT License](LICENSE). The standalone zipapp includes the same license and copyright notice.

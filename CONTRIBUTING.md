@@ -1,6 +1,8 @@
 # Contributing
 
-Start with a reproducible input, the command, expected outcome, observed exit code and Python/OS version. Use synthetic data. Consult SECURITY.md for sensitive reports. The license is awaiting owner approval. Please hold third-party code submissions until contribution terms are established.
+Start with a reproducible input, the command, expected outcome, observed exit code and Python/OS version. Use synthetic data. Consult [the security policy](SECURITY.md) for sensitive reports.
+
+Submit changes through a pull request. Only contribute work you have the right to share under the project's [MIT License](LICENSE).
 
 From a trusted checkout run:
 

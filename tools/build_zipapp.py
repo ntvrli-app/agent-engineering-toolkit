@@ -13,7 +13,10 @@ def build():
     destination = parser.parse_args().output
     root = Path(__file__).resolve().parents[1]
     modules = ["__init__", "__main__", "cli", "contracts", "files"]
-    source = {"__main__.py": b"from aet.cli import main\nraise SystemExit(main())\n"}
+    source = {
+        "__main__.py": b"from aet.cli import main\nraise SystemExit(main())\n",
+        "LICENSE": (root / "LICENSE").read_bytes(),
+    }
     for module in modules:
         name = f"aet/{module}.py"
         source[name] = (root / name).read_bytes()

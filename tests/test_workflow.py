@@ -124,8 +124,9 @@ class WorkflowTests(unittest.TestCase):
         subprocess.run(args, check=True)
         self.assertEqual(dest.read_bytes(), self.app.read_bytes())
         with zipfile.ZipFile(dest) as archive:
+            self.assertEqual(archive.read("LICENSE"), (ROOT / "LICENSE").read_bytes())
             self.assertEqual(set(archive.namelist()), {
-                "__main__.py", "aet/__init__.py", "aet/__main__.py", "aet/cli.py",
+                "LICENSE", "__main__.py", "aet/__init__.py", "aet/__main__.py", "aet/cli.py",
                 "aet/contracts.py", "aet/files.py",
             })
         self.assertNotEqual(subprocess.run(args, capture_output=True).returncode, 0)
